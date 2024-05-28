@@ -2,7 +2,7 @@ The introduction of AI has revolutionized the executive recruitment sector. Exec
 
 ![](https://woodside-ss.com/wp-content/uploads/2023/05/Group-2s.png) 
 
-The Functions of Executive Recruitment Firms  in the Contemporary Workplace
+**The Functions of Executive Recruitment Firms  in the Contemporary Workplace**
 
 Most [**Executive Recruitment Firms**](https://woodside-ss.com/services/) are employed by consulting firms or by particular companies.
 
